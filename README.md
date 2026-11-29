@@ -1,6 +1,6 @@
-# Kayiranga Don Jesus — portfolio
+# Don Jesus
 
-Personal site of Kayiranga Don Jesus, blockchain engineer and smart contract
+Personal site of Don Jesus, blockchain engineer and smart contract
 developer in Kigali, Rwanda.
 
 Plain HTML, CSS and a little JavaScript. No framework, no build step, no dependencies.
