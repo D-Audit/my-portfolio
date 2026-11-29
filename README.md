@@ -1,86 +1,47 @@
-# KAYIRANGA Don Jesus - Portfolio
+# Kayiranga Don Jesus — portfolio
 
-Personal portfolio for KAYIRANGA Don Jesus, a Blockchain Engineer and Smart Contract Developer (Solana & EVM) based in Kigali, Rwanda.
+Personal site of Kayiranga Don Jesus, blockchain engineer and smart contract
+developer in Kigali, Rwanda.
 
-## Highlights
+Plain HTML, CSS and a little JavaScript. No framework, no build step, no dependencies.
 
-- Blockchain engineering: smart contracts on Solana and EVM-compatible chains
-- Full-stack development across web, mobile, and desktop
-- Professional experience as CTO at Nexino Technologies Ltd.
-- Featured work: Xelora AI and AI Recruiter
-- Connect Wallet button with public MetaMask address on the contact section
-- Downloadable resume at `/resume.pdf`
-- Built with Gatsby and React
+## Run it locally
 
-## Run locally
+You need [Node.js](https://nodejs.org) (any recent version).
 
 ```sh
-corepack yarn install
+npm run dev
 ```
 
-### Development
+Then open <http://localhost:3000>. Use another port with `node scripts/serve.js 8080`.
 
-```bash
-corepack yarn develop
-```
+You can also just double-click `index.html` to open it in a browser.
 
-The site will be available at `http://localhost:8000`
+## Where things live
 
-### Build for Production
+| File                    | What it is                                     |
+| ----------------------- | ---------------------------------------------- |
+| `index.html`            | All page content: bio, experience, projects     |
+| `assets/css/style.css`  | Styles. Colors are variables at the top         |
+| `assets/js/main.js`     | Theme toggle, copy buttons, certificate viewer  |
+| `assets/img/`           | Mark, favicon, certificates, link-preview image |
+| `scripts/make-mark.js`  | Regenerates the mark from the wallet address    |
+| `resume.pdf`            | Downloadable resume                             |
 
-```bash
-corepack yarn build
-```
+## The mark
 
-## 📝 Customization
+The pixel logo is generated from my EVM address: each hex digit fills one square of a
+mirrored 7×7 grid. Run `node scripts/make-mark.js` to regenerate it.
 
-### Update Personal Information
+The colors are ink (`#0b0c10`) and sun yellow (`#f2c14e`), a nod to the sun on Rwanda's flag.
 
-Edit content sections to reflect your:
+To add a project, copy one `<li>` in the "More projects" list in `index.html`.
 
-- Professional bio
-- Work experience
-- Project descriptions
-- Skills and expertise
-- Contact details
+## Deploy
 
-### Modify Styling
+The folder is the site. On Vercel, import the repo and deploy — `vercel.json`
+already tells it there is no build step. Netlify, GitHub Pages and Cloudflare
+Pages work the same way: publish the repository root.
 
-Customize colors, fonts, and layout to match your personal brand.
-
-### Add Projects
-
-Include links to live demos and source code repositories for all featured work.
-
-## 📄 Resume
-
-A downloadable resume is available at `/resume.pdf`
-
-## 🔗 Social Links
-
-Connect on:
-
-- LinkedIn
-- GitHub
-- Twitter/X
-- Personal Website
-
-## 📄 Attribution
-
-This portfolio is customized from Brittany Chiang's open-source v4 portfolio. The original work is available under the MIT License.
-
-## 📄 License
-
-This project is available under the MIT License.
-
-## 👨‍💻 Author
-
-**KAYIRANGA Don Jesus**
-
-- GitHub: [@D-Audit](https://github.com/D-Audit)
-- Location: Kigali, Rwanda
-- Role: Blockchain Engineer, Smart Contract Developer, CTO
-
----
-
-Portfolio built with attention to detail and professional presentation.
+After you know the final domain, update the `canonical` and `og:image` URLs in
+the `<head>` of `index.html` so link previews work.
